@@ -1,0 +1,31 @@
+{
+  "name": "extract-chatgpt",
+  "version": "1.0.0",
+  "description": "ChatGPT を使ってHTMLから記事を抜き出す",
+  "main": "index.js",
+
+  "bin": {
+    "extract-chatgpt": "./extract_chatgpt.js"
+  },
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akiraak/extract-chatgpt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/akiraak/extract-chatgpt/issues"
+  },
+  "homepage": "https://github.com/akiraak/extract-chatgpt#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "jsdom": "^27.2.0",
+    "openai": "^6.10.0",
+    "puppeteer": "^24.32.0"
+  }
+}
