@@ -9,8 +9,7 @@ const OpenAI = require('openai');
 // 設定 (Configuration)
 // ==========================================
 const CONFIG = {
-  // ★重要: 存在しないモデル名を修正 (gpt-5-mini -> gpt-4o-mini)
-  OPENAI_MODEL: "gpt-5-mini", 
+  OPENAI_MODEL: "gpt-5", 
   
   SYSTEM_PROMPT: `You are an expert web scraper.
 Extract the "article title (title)", "article content (content)", and "site domain (domain)" from the provided HTML text and return them in JSON format.
